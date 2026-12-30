@@ -50,4 +50,5 @@ Repository Contents
 
 • Warehouse_Retail_Sales_Analysis.pbix — Interactive Power BI Desktop report file
 • warehouse_sales_cleaning_analysis.sql — MySQL queries used for data cleaning, EDA, and aggregations
-• dashboard_preview.png — Screenshot of the completed Power BI dashboard
+• ![Dashboard Preview](<Screenshot 2026-12-29 192845.png>)
+
