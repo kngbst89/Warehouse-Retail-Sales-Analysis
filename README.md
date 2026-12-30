@@ -38,17 +38,17 @@ Connected Power BI Desktop directly to the cleaned MySQL database (Import mode) 
 
 Key DAX Measures Used
 
-dax
+'''dax
 Combined Sales = SUM('sales warehouse_sales'[retail_sales]) + SUM('sales warehouse_sales'[warehouse_sales])
 
 Retail Share % = DIVIDE(SUM('sales warehouse_sales'[retail_sales]), [Combined Sales], 0)
 
 Warehouse Share % = DIVIDE(SUM('sales warehouse_sales'[warehouse_sales]), [Combined Sales], 0)
-Use code with caution.
-
+'''
 Repository Contents
 
 • Warehouse_Retail_Sales_Analysis.pbix — Interactive Power BI Desktop report file
 • warehouse_sales_cleaning_analysis.sql — MySQL queries used for data cleaning, EDA, and aggregations
-• ![Dashboard Preview](<Screenshot 2026-12-29 192845.png>)
+ ![Dashboard Preview](dashboard5_preview.png)
+
 
